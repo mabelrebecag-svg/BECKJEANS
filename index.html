@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BeckJeans | Estilo que te hace única</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#171717;--cream:#f6f2eb;--clay:#a66d4e;--muted:#777}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:'DM Sans',sans-serif}
+a{color:inherit;text-decoration:none}.announcement{background:var(--ink);color:white;text-align:center;padding:10px;font-size:10px;letter-spacing:.2em;text-transform:uppercase}
+nav{height:76px;padding:0 6vw;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;background:#f6f2ebed;backdrop-filter:blur(12px);z-index:5;border-bottom:1px solid #ddd}
+.logo{font-size:21px;font-weight:700;letter-spacing:.16em}.logo span{font-family:'Playfair Display';font-style:italic;font-weight:400}
+.links{display:flex;gap:30px;font-size:11px;letter-spacing:.12em;text-transform:uppercase}.navbtn{border:1px solid;padding:12px 18px;font-size:10px;letter-spacing:.12em;text-transform:uppercase}
+.hero{min-height:650px;display:grid;grid-template-columns:48% 52%;background:#d7c8b8;overflow:hidden}
+.copy{padding:10vw 4vw 8vw 11vw;display:flex;flex-direction:column;justify-content:center}.eyebrow,.kicker{font-size:10px;letter-spacing:.24em;text-transform:uppercase;color:var(--clay)}
+h1{font:500 clamp(58px,7.4vw,108px)/.92 'Playfair Display',serif;letter-spacing:-.05em;margin:24px 0}h1 em{color:#8d6249}
+.copy p{font-size:13px;line-height:1.9;color:#5e554e;max-width:340px}.btn{display:inline-block;background:var(--ink);color:white;padding:16px 23px;font-size:10px;letter-spacing:.15em;text-transform:uppercase;margin-top:24px;width:max-content}
+.heroimg{min-height:650px;background:linear-gradient(90deg,#d7c8b8 0%,transparent 24%),url('assets/palazzo-celeste.jpg') center 30%/cover;animation:heroZoom 14s ease-in-out infinite alternate}
+.ticker{background:var(--ink);color:white;overflow:hidden;padding:17px 0;white-space:nowrap}.ticker-track{display:flex;width:max-content;animation:marquee 26s linear infinite}.ticker span{font:italic 19px 'Playfair Display';padding:0 30px;letter-spacing:.04em}.ticker i{font-style:normal;color:#c5a58d;font-size:12px}.ticker:hover .ticker-track{animation-play-state:paused}
+section.collection{padding:90px 7vw}.heading{display:flex;justify-content:space-between;align-items:end;margin-bottom:38px}.heading h2,.editorial h2,.manifesto h2{font:500 clamp(38px,5vw,64px)/1 'Playfair Display',serif;margin:12px 0}.heading p{max-width:270px;color:var(--muted);font-size:12px;line-height:1.7}
+.products{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}.product{min-width:0;opacity:0;transform:translateY(28px);transition:opacity .75s cubic-bezier(.2,.75,.25,1),transform .75s cubic-bezier(.2,.75,.25,1)}.product.visible{opacity:1;transform:translateY(0)}.product:nth-child(2){transition-delay:.08s}.product:nth-child(3){transition-delay:.16s}.product:nth-child(4){transition-delay:.24s}.product:nth-child(5){transition-delay:.08s}.product:nth-child(6){transition-delay:.16s}.product:nth-child(7){transition-delay:.24s}.product:nth-child(8){transition-delay:.32s}.photo{display:block;position:relative;height:420px;overflow:hidden;background:#ddd}.photo img{width:100%;height:100%;object-fit:cover;transition:transform .7s}.product:hover img{transform:scale(1.045)}.photo span{position:absolute;top:14px;left:14px;background:var(--cream);padding:8px;font-size:9px;letter-spacing:.1em}.photo b{position:absolute;bottom:14px;left:14px;right:14px;text-align:center;background:#f6f2ebed;padding:14px;font-size:10px;letter-spacing:.12em;text-transform:uppercase;opacity:0;transform:translateY(8px);transition:.3s}.product:hover .photo b{opacity:1;transform:none}
+.info{display:flex;justify-content:space-between;align-items:center;padding:15px 2px}.info h3{font-size:12px;margin:0 0 5px}.info p,.info small{font-size:10px;color:var(--muted);margin:0}
+.editorial{display:grid;grid-template-columns:1fr 1fr;background:#e6ded3}.editorial img{width:100%;height:100%;max-height:600px;object-fit:cover;transition:transform 1s}.editorial:hover img{transform:scale(1.025)}.editorial-copy{padding:10%;display:flex;flex-direction:column;justify-content:center}.editorial-copy p{font-size:12px;line-height:1.9;color:#6d6259;max-width:370px}
+.manifesto{padding:100px 8vw;text-align:center;background:#b18b70;color:white;position:relative;overflow:hidden}.manifesto:before,.manifesto:after{content:"DENIM";position:absolute;font:clamp(100px,18vw,230px) "Playfair Display";color:#ffffff0d;top:50%;transform:translateY(-50%);pointer-events:none}.manifesto:before{left:-3%}.manifesto:after{right:-4%}.manifesto h2{font-size:clamp(42px,6vw,76px);line-height:1.08}.manifesto p{font-size:12px;letter-spacing:.08em}
+.contact{text-align:center;padding:85px 20px}.contact h2{font:500 clamp(36px,4vw,54px) 'Playfair Display'}.footer{background:#171717;color:white;padding:40px 7vw;display:flex;justify-content:space-between;align-items:center}.footer small{color:#aaa;font-size:10px}
+@keyframes marquee{to{transform:translateX(-50%)}}@keyframes heroZoom{from{background-size:auto,100% auto}to{background-size:auto,108% auto}}@keyframes fadeUp{to{opacity:1;transform:translateY(0)}}\n.reveal{opacity:0;transform:translateY(24px);transition:opacity .8s,transform .8s}.reveal.visible{opacity:1;transform:none}\n@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}\n@media(max-width:850px){.links{display:none}.hero{grid-template-columns:1fr}.copy{padding:70px 8vw}.heroimg{min-height:470px}.products{grid-template-columns:repeat(2,minmax(0,1fr))}.photo{height:350px}.editorial{grid-template-columns:1fr}.editorial img{height:480px}.heading{display:block}.footer{gap:20px;flex-direction:column;text-align:center}}
+@media(max-width:520px){nav{height:66px;padding:0 5vw}.logo{font-size:17px}.navbtn{font-size:8px;padding:10px}.heroimg{min-height:390px}.products{grid-template-columns:1fr}.photo{height:430px}section.collection{padding:70px 6vw}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+
+/* Hover de botones: elevación ligera, contraste y foco accesible */
+.btn,.navbtn{
+  position:relative;
+  overflow:hidden;
+  transition:transform .28s ease,background-color .28s ease,color .28s ease,
+             box-shadow .28s ease,border-color .28s ease;
+}
+.btn:hover,.navbtn:hover{
+  transform:translateY(-4px);
+  box-shadow:0 12px 24px rgba(23,23,23,.18);
+}
+.btn:hover{background:#8d6249;border-color:#8d6249}
+.navbtn:hover{background:var(--ink);color:#fff}
+.btn:active,.navbtn:active{transform:translateY(-1px) scale(.98);box-shadow:0 5px 12px rgba(23,23,23,.14)}
+.btn:focus-visible,.navbtn:focus-visible,a:focus-visible{
+  outline:2px solid var(--clay);outline-offset:4px
+}
+.btn::after{
+  content:"";
+  position:absolute;
+  top:0;left:-130%;width:75%;height:100%;
+  background:linear-gradient(110deg,transparent,rgba(255,255,255,.2),transparent);
+  transform:skewX(-20deg);
+  transition:left .55s ease;
+}
+.btn:hover::after{left:150%}
+
+</style></head>
+<body>
+<div class="announcement">Nueva colección · Denim para todos tus días · BeckJeans</div>
+<nav><a class="logo" href="#inicio">BECK<span>JEANS</span></a><div class="links"><a href="#coleccion">Colección</a><a href="#nosotros">Nuestra esencia</a><a href="#contacto">Instagram</a></div><a class="navbtn" href="#coleccion">Descubre más ↗</a></nav>
+<main>
+<section class="hero" id="inicio"><div class="copy"><div class="eyebrow">Nueva colección / 2026</div><h1>Denim<br>that feels<br><em>like you.</em></h1><p>Jeans que acompañan tu estilo, resaltan tu esencia y hacen que cada look se sienta tuyo.</p><a class="btn" href="#coleccion">Explorar colección ↗</a></div><div class="heroimg" role="img" aria-label="Modelo con palazzo celeste"></div></section>
+<div class="ticker" aria-label="Find your fit, feel the denim, made to move, own your style"><div class="ticker-track"><span>Find your fit <i>✳</i></span><span>Feel the denim</span><span><i>✳</i> Made to move</span><span>Own your style</span><span>Find your fit <i>✳</i></span><span>Feel the denim</span><span><i>✳</i> Made to move</span><span>Own your style</span></div></div>
+<section class="collection" id="coleccion"><div class="heading"><div><div class="kicker">01 — The denim edit</div><h2>Encuentra tu fit.</h2></div><p>Una selección de siluetas para combinar, repetir y hacer completamente tuyas.</p></div><div class="products">
+
+    <article class="product">
+      <a class="photo" href="https://www.instagram.com/beck.jeans09/" target="_blank" rel="noopener">
+        <img src="assets/palazzo-celeste.jpg" alt="Palazzo celeste Celeste BeckJeans" loading="lazy">
+        <span>MODELO 01</span><b>Ver en Instagram ↗</b>
+      </a>
+      <div class="info"><div><h3>Palazzo celeste</h3><p>Celeste</p></div><small>BECKJEANS</small></div>
+    </article>
+
+    <article class="product">
+      <a class="photo" href="https://www.instagram.com/beck.jeans09/" target="_blank" rel="noopener">
+        <img src="assets/flared-azul.jpg" alt="Flared Azul BeckJeans" loading="lazy">
+        <span>MODELO 02</span><b>Ver en Instagram ↗</b>
+      </a>
+      <div class="info"><div><h3>Flared</h3><p>Azul</p></div><small>BECKJEANS</small></div>
+    </article>
+
+    <article class="product">
+      <a class="photo" href="https://www.instagram.com/beck.jeans09/" target="_blank" rel="noopener">
+        <img src="assets/straight-leg-negro.jpg" alt="Straight leg Negro BeckJeans" loading="lazy">
+        <span>MODELO 03</span><b>Ver en Instagram ↗</b>
+      </a>
+      <div class="info"><div><h3>Straight leg</h3><p>Negro</p></div><small>BECKJEANS</small></div>
+    </article>
+
+    <article class="product">
+      <a class="photo" href="https://www.instagram.com/beck.jeans09/" target="_blank" rel="noopener">
+        <img src="assets/wide-leg-blanco.jpg" alt="Wide leg Blanco BeckJeans" loading="lazy">
+        <span>MODELO 04</span><b>Ver en Instagram ↗</b>
+      </a>
+      <div class="info"><div><h3>Wide leg</h3><p>Blanco</p></div><small>BECKJEANS</small></div>
+    </article>
+
+    <article class="product">
+      <a class="photo" href="https://www.instagram.com/beck.jeans09/" target="_blank" rel="noopener">
+        <img src="assets/wide-leg-azul-oscuro.jpg" alt="Wide leg Azul oscuro BeckJeans" loading="lazy">
+        <span>MODELO 05</span><b>Ver en Instagram ↗</b>
+      </a>
+      <div class="info"><div><h3>Wide leg</h3><p>Azul oscuro</p></div><small>BECKJEANS</small></div>
+    </article>
+
+    <article class="product">
+      <a class="photo" href="https://www.instagram.com/beck.jeans09/" target="_blank" rel="noopener">
+        <img src="assets/bootcut-rosa.jpg" alt="Bootcut Rosa BeckJeans" loading="lazy">
+        <span>MODELO 06</span><b>Ver en Instagram ↗</b>
+      </a>
+      <div class="info"><div><h3>Bootcut</h3><p>Rosa</p></div><small>BECKJEANS</small></div>
+    </article>
+
+    <article class="product">
+      <a class="photo" href="https://www.instagram.com/beck.jeans09/" target="_blank" rel="noopener">
+        <img src="assets/wide-leg-marron.jpg" alt="Wide leg Marrón BeckJeans" loading="lazy">
+        <span>MODELO 07</span><b>Ver en Instagram ↗</b>
+      </a>
+      <div class="info"><div><h3>Wide leg</h3><p>Marrón</p></div><small>BECKJEANS</small></div>
+    </article>
+
+    <article class="product">
+      <a class="photo" href="https://www.instagram.com/beck.jeans09/" target="_blank" rel="noopener">
+        <img src="assets/palazzo-beige.jpg" alt="Palazzo Beige BeckJeans" loading="lazy">
+        <span>MODELO 08</span><b>Ver en Instagram ↗</b>
+      </a>
+      <div class="info"><div><h3>Palazzo</h3><p>Beige</p></div><small>BECKJEANS</small></div>
+    </article>
+</div></section>
+<section class="editorial" id="nosotros"><img src="assets/palazzo-beige.jpg" alt="Palazzo beige BeckJeans" loading="lazy"><div class="editorial-copy"><div class="kicker">02 — Our point of view</div><h2>No es solo un jean.<br>Es tu manera de ser.</h2><p>En BeckJeans creemos que el mejor look es el que te representa. Prendas versátiles, con personalidad y listas para acompañarte en cada plan.</p><a class="btn" href="#coleccion">Ver la colección ↗</a></div></section>
+<section class="manifesto"><div class="kicker" style="color:#fff">BECKJEANS — DENIM CLUB</div><h2>Wear what makes<br>you feel you.</h2><p>Sin reglas. Sin etiquetas. Solo tu estilo.</p></section>
+<section class="contact" id="contacto"><div class="kicker">03 — Síguenos</div><h2>Tu próximo jean te espera.</h2><p>Descubre los modelos y novedades en nuestro Instagram.</p><a class="btn" href="https://www.instagram.com/beck.jeans09/" target="_blank" rel="noopener">Visítanos en Instagram ↗</a></section>
+</main><footer class="footer"><a class="logo" href="#inicio">BECK<span>JEANS</span></a><small>© 2026 BeckJeans. Hecho para expresar tu estilo.</small><a href="https://www.instagram.com/beck.jeans09/" target="_blank" rel="noopener">INSTAGRAM ↗</a></footer>
+<script>
+const revealObserver = new IntersectionObserver((entries) => {
+  entries.forEach((entry) => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add("visible");
+      revealObserver.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.12 });
+document.querySelectorAll(".product, .heading, .editorial-copy, .manifesto, .contact").forEach((el) => {
+  el.classList.add("reveal");
+  revealObserver.observe(el);
+});
+</script>
+</body></html>
